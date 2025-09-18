@@ -15,7 +15,7 @@
 ## 安裝方式
 1. 下載專案到本地
     ```bash
-    git clone https://github.com/你的帳號/Novel_Download.git`
+    git clone https://github.com/Lizzy1219/Novel_Download.git`
     cd Novel_Download
     ```
 2. 手動安裝套件
